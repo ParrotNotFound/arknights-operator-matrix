@@ -1,0 +1,4434 @@
+{
+  "operators": [
+    {
+      "id": "char_4152_morphs",
+      "name": "莫菲丝",
+      "sort": 443,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Morpheus",
+      "w": 503,
+      "h": 411
+    },
+    {
+      "id": "char_4240_roland",
+      "name": "罗兰",
+      "sort": 442,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Roland",
+      "w": 269,
+      "h": 457
+    },
+    {
+      "id": "char_4241_renatu",
+      "name": "初旬",
+      "sort": 441,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Renature",
+      "w": 329,
+      "h": 433
+    },
+    {
+      "id": "char_4247_oxi",
+      "name": "塔露拉",
+      "sort": 440,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Talulah",
+      "w": 525,
+      "h": 421
+    },
+    {
+      "id": "char_4244_tocka",
+      "name": "冻河",
+      "sort": 439,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Тоска",
+      "w": 441,
+      "h": 432
+    },
+    {
+      "id": "char_4246_dminon",
+      "name": "国度",
+      "sort": 438,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Территория",
+      "w": 450,
+      "h": 496
+    },
+    {
+      "id": "char_4245_alga",
+      "name": "奥尔佳",
+      "sort": 437,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Ольга",
+      "w": 330,
+      "h": 426
+    },
+    {
+      "id": "char_4169_caledo",
+      "name": "镜匠",
+      "sort": 436,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Caleido",
+      "w": 551,
+      "h": 470
+    },
+    {
+      "id": "char_4170_hdbell",
+      "name": "行铃",
+      "sort": 435,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Herdbells",
+      "w": 432,
+      "h": 437
+    },
+    {
+      "id": "char_4231_clemnt",
+      "name": "克莱门莎",
+      "sort": 434,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Clementia",
+      "w": 498,
+      "h": 458
+    },
+    {
+      "id": "char_393_toledo",
+      "name": "德·托莱多",
+      "sort": 433,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "de Toledo",
+      "w": 373,
+      "h": 520
+    },
+    {
+      "id": "char_4232_hbound",
+      "name": "旅骨",
+      "sort": 432,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Homebound",
+      "w": 370,
+      "h": 396
+    },
+    {
+      "id": "char_4217_makoto",
+      "name": "结城理",
+      "sort": 431,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Makoto Yuki",
+      "w": 205,
+      "h": 396
+    },
+    {
+      "id": "char_4218_aigis",
+      "name": "埃癸斯",
+      "sort": 430,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Aegis",
+      "w": 254,
+      "h": 402
+    },
+    {
+      "id": "char_4219_yukari",
+      "name": "岳羽由加莉",
+      "sort": 429,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Yukari Takeba",
+      "w": 338,
+      "h": 376
+    },
+    {
+      "id": "char_4220_kormr",
+      "name": "虎狼丸",
+      "sort": 428,
+      "prof": "近卫",
+      "rarity": "0",
+      "en": "Koromaru",
+      "w": 399,
+      "h": 284
+    },
+    {
+      "id": "char_1015_aglna2",
+      "name": "予愿安洁莉娜",
+      "sort": 427,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Angelina the Mellow Wish",
+      "w": 403,
+      "h": 436
+    },
+    {
+      "id": "char_4235_thumpy",
+      "name": "珊比",
+      "sort": 426,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Thumpy",
+      "w": 404,
+      "h": 472
+    },
+    {
+      "id": "char_4237_jcinta",
+      "name": "嘉辛塔",
+      "sort": 425,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Jacinta",
+      "w": 331,
+      "h": 465
+    },
+    {
+      "id": "char_4236_tmslot",
+      "name": "时隙",
+      "sort": 424,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Timeslot",
+      "w": 479,
+      "h": 395
+    },
+    {
+      "id": "char_4230_mcnist",
+      "name": "机械师",
+      "sort": 423,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Mechanist",
+      "w": 289,
+      "h": 414
+    },
+    {
+      "id": "char_4229_aphris",
+      "name": "谬因",
+      "sort": 422,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Aphrissa",
+      "w": 416,
+      "h": 459
+    },
+    {
+      "id": "char_4234_pedro",
+      "name": "佩德洛",
+      "sort": 421,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Pedro",
+      "w": 325,
+      "h": 380
+    },
+    {
+      "id": "char_1048_orchd2",
+      "name": "焰狐龙梓兰",
+      "sort": 420,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Violet Mizutsune Orchid",
+      "w": 359,
+      "h": 471
+    },
+    {
+      "id": "char_1049_catap2",
+      "name": "雷狼龙S空爆",
+      "sort": 419,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Zinogre S Catapult",
+      "w": 554,
+      "h": 447
+    },
+    {
+      "id": "char_4215_buddy",
+      "name": "罗德岛隐秘队",
+      "sort": 418,
+      "prof": "先锋",
+      "rarity": "0",
+      "en": "Rhodes Island Recon",
+      "w": 313,
+      "h": 288
+    },
+    {
+      "id": "char_1052_kalts2",
+      "name": "凯尔希·思衡托",
+      "sort": 417,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Kal'tsit·Esperanta",
+      "w": 839,
+      "h": 677
+    },
+    {
+      "id": "char_4228_closur",
+      "name": "可露希尔",
+      "sort": 416,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Closure",
+      "w": 357,
+      "h": 390
+    },
+    {
+      "id": "char_4226_veen",
+      "name": "维伊",
+      "sort": 415,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Вий",
+      "w": 376,
+      "h": 455
+    },
+    {
+      "id": "char_4225_tanya",
+      "name": "裂响",
+      "sort": 414,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Crackborne",
+      "w": 270,
+      "h": 407
+    },
+    {
+      "id": "char_4227_gallus",
+      "name": "GALLUS²",
+      "sort": 413,
+      "prof": "术师",
+      "rarity": "0",
+      "en": "GALLUS²",
+      "w": 422,
+      "h": 488
+    },
+    {
+      "id": "char_1051_headb2",
+      "name": "怒潮凛冬",
+      "sort": 412,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Zima the Raging Tide",
+      "w": 453,
+      "h": 425
+    },
+    {
+      "id": "char_4224_turdus",
+      "name": "乌啾",
+      "sort": 411,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Укусик",
+      "w": 271,
+      "h": 415
+    },
+    {
+      "id": "char_4223_botany",
+      "name": "伯塔尼",
+      "sort": 410,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Ботани",
+      "w": 419,
+      "h": 474
+    },
+    {
+      "id": "char_4037_demetr",
+      "name": "贝洛内",
+      "sort": 409,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Bellone",
+      "w": 325,
+      "h": 427
+    },
+    {
+      "id": "char_4031_liesel",
+      "name": "复奏",
+      "sort": 408,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Ripresa",
+      "w": 285,
+      "h": 436
+    },
+    {
+      "id": "char_2027_wang",
+      "name": "望",
+      "sort": 407,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Wang",
+      "w": 455,
+      "h": 475
+    },
+    {
+      "id": "char_1050_chen3",
+      "name": "赤刃明霄陈",
+      "sort": 406,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Ch'en the Dawnstreak",
+      "w": 392,
+      "h": 501
+    },
+    {
+      "id": "char_4222_taraxa",
+      "name": "风絮",
+      "sort": 405,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Taraxacum",
+      "w": 305,
+      "h": 437
+    },
+    {
+      "id": "char_4221_ju",
+      "name": "矩",
+      "sort": 404,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Ju",
+      "w": 376,
+      "h": 476
+    },
+    {
+      "id": "char_4056_titi",
+      "name": "缇缇",
+      "sort": 403,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Titi",
+      "w": 313,
+      "h": 498
+    },
+    {
+      "id": "char_1022_flwr2",
+      "name": "撷英调香师",
+      "sort": 402,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Perfumer the Distilled",
+      "w": 390,
+      "h": 423
+    },
+    {
+      "id": "char_4166_varkis",
+      "name": "摆渡人",
+      "sort": 401,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Varkáris",
+      "w": 496,
+      "h": 452
+    },
+    {
+      "id": "char_4212_nasti",
+      "name": "娜斯提",
+      "sort": 400,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Nasti",
+      "w": 382,
+      "h": 425
+    },
+    {
+      "id": "char_4214_cairn",
+      "name": "响石",
+      "sort": 399,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Cairn",
+      "w": 322,
+      "h": 398
+    },
+    {
+      "id": "char_4213_skybx",
+      "name": "天空盒",
+      "sort": 398,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Skybox",
+      "w": 424,
+      "h": 490
+    },
+    {
+      "id": "char_1045_svash2",
+      "name": "凛御银灰",
+      "sort": 397,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "SilverAsh the Reignfrost",
+      "w": 422,
+      "h": 428
+    },
+    {
+      "id": "char_1046_sbell2",
+      "name": "圣聆初雪",
+      "sort": 396,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Pramanix the Prerita",
+      "w": 425,
+      "h": 427
+    },
+    {
+      "id": "char_1047_halo2",
+      "name": "溯光星源",
+      "sort": 395,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Astgenne the Lightchaser",
+      "w": 518,
+      "h": 441
+    },
+    {
+      "id": "char_4211_snhunt",
+      "name": "雪猎",
+      "sort": 394,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Snow Hunter",
+      "w": 299,
+      "h": 383
+    },
+    {
+      "id": "char_394_hadiya",
+      "name": "哈蒂娅",
+      "sort": 393,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Hadiya",
+      "w": 590,
+      "h": 471
+    },
+    {
+      "id": "char_4051_akkord",
+      "name": "协律",
+      "sort": 392,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Akkord",
+      "w": 486,
+      "h": 454
+    },
+    {
+      "id": "char_4204_mantra",
+      "name": "真言",
+      "sort": 391,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Mantra",
+      "w": 327,
+      "h": 415
+    },
+    {
+      "id": "char_4207_branch",
+      "name": "折桠",
+      "sort": 390,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Веточки",
+      "w": 356,
+      "h": 400
+    },
+    {
+      "id": "char_4208_wintim",
+      "name": "冬时",
+      "sort": 389,
+      "prof": "先锋",
+      "rarity": "3",
+      "en": "Снегyрочка",
+      "w": 271,
+      "h": 396
+    },
+    {
+      "id": "char_4182_oblvns",
+      "name": "丰川祥子",
+      "sort": 388,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Togawa Sakiko",
+      "w": 347,
+      "h": 370
+    },
+    {
+      "id": "char_4184_dolris",
+      "name": "三角初华",
+      "sort": 387,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Misumi Uika",
+      "w": 271,
+      "h": 389
+    },
+    {
+      "id": "char_4183_mortis",
+      "name": "若叶睦",
+      "sort": 386,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Wakaba Mutsumi",
+      "w": 287,
+      "h": 409
+    },
+    {
+      "id": "char_4186_tmoris",
+      "name": "八幡海铃",
+      "sort": 385,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Yahata Umiri",
+      "w": 295,
+      "h": 386
+    },
+    {
+      "id": "char_4185_amoris",
+      "name": "祐天寺若麦",
+      "sort": 384,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Yūtenji Nyamu",
+      "w": 530,
+      "h": 399
+    },
+    {
+      "id": "char_1044_hsgma2",
+      "name": "斩业星熊",
+      "sort": 383,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Hoshiguma the Breacher",
+      "w": 391,
+      "h": 415
+    },
+    {
+      "id": "char_4202_haruka",
+      "name": "遥",
+      "sort": 382,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Haruka",
+      "w": 417,
+      "h": 423
+    },
+    {
+      "id": "char_4203_kichi",
+      "name": "吉星",
+      "sort": 381,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Kichisei",
+      "w": 391,
+      "h": 436
+    },
+    {
+      "id": "char_4199_makiri",
+      "name": "松桐",
+      "sort": 380,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Matsukiri",
+      "w": 293,
+      "h": 432
+    },
+    {
+      "id": "char_4195_radian",
+      "name": "电弧",
+      "sort": 379,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Raidian",
+      "w": 268,
+      "h": 428
+    },
+    {
+      "id": "char_1043_leizi2",
+      "name": "司霆惊蛰",
+      "sort": 378,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Leizi the Thunderbringer",
+      "w": 367,
+      "h": 455
+    },
+    {
+      "id": "char_4196_reckpr",
+      "name": "录武官",
+      "sort": 377,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Record Keeper",
+      "w": 252,
+      "h": 398
+    },
+    {
+      "id": "char_1042_phatm2",
+      "name": "酒神",
+      "sort": 376,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Tragodia",
+      "w": 279,
+      "h": 441
+    },
+    {
+      "id": "char_4191_tippi",
+      "name": "蒂比",
+      "sort": 375,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Tippi",
+      "w": 406,
+      "h": 406
+    },
+    {
+      "id": "char_4198_christ",
+      "name": "Miss.Christine",
+      "sort": 374,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Miss.Christine",
+      "w": 406,
+      "h": 283
+    },
+    {
+      "id": "char_1041_angel2",
+      "name": "新约能天使",
+      "sort": 373,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Exusiai the New Covenant",
+      "w": 547,
+      "h": 448
+    },
+    {
+      "id": "char_4193_lemuen",
+      "name": "蕾缪安",
+      "sort": 372,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Lemuen",
+      "w": 423,
+      "h": 410
+    },
+    {
+      "id": "char_4194_rmixer",
+      "name": "信仰搅拌机",
+      "sort": 371,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Sankta Miksaparato",
+      "w": 397,
+      "h": 550
+    },
+    {
+      "id": "char_4187_graceb",
+      "name": "聆音",
+      "sort": 370,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Gracebearer",
+      "w": 395,
+      "h": 417
+    },
+    {
+      "id": "char_4188_confes",
+      "name": "CONFESS-47",
+      "sort": 369,
+      "prof": "先锋",
+      "rarity": "0",
+      "en": "CONFESS-47",
+      "w": 370,
+      "h": 320
+    },
+    {
+      "id": "char_4179_monstr",
+      "name": "Mon3tr",
+      "sort": 368,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Mon3tr",
+      "w": 377,
+      "h": 448
+    },
+    {
+      "id": "char_4178_alanna",
+      "name": "阿兰娜",
+      "sort": 367,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Alanna",
+      "w": 332,
+      "h": 398
+    },
+    {
+      "id": "char_445_wscoot",
+      "name": "骋风",
+      "sort": 366,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Windscoot",
+      "w": 266,
+      "h": 420
+    },
+    {
+      "id": "char_450_necras",
+      "name": "死芒",
+      "sort": 365,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Necrass",
+      "w": 477,
+      "h": 478
+    },
+    {
+      "id": "char_4171_wulfen",
+      "name": "钼铅",
+      "sort": 364,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Wulfenite",
+      "w": 341,
+      "h": 385
+    },
+    {
+      "id": "char_4177_brigid",
+      "name": "水灯心",
+      "sort": 363,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Brigid",
+      "w": 294,
+      "h": 367
+    },
+    {
+      "id": "char_4010_etlchi",
+      "name": "隐德来希",
+      "sort": 362,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Entelechia",
+      "w": 364,
+      "h": 514
+    },
+    {
+      "id": "char_4173_nowell",
+      "name": "诺威尔",
+      "sort": 361,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Nowell",
+      "w": 372,
+      "h": 430
+    },
+    {
+      "id": "char_2026_yu",
+      "name": "余",
+      "sort": 360,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Yu",
+      "w": 481,
+      "h": 430
+    },
+    {
+      "id": "char_1040_blaze2",
+      "name": "烛煌",
+      "sort": 359,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Blaze the Igniting Spark",
+      "w": 522,
+      "h": 448
+    },
+    {
+      "id": "char_4052_surfer",
+      "name": "寻澜",
+      "sort": 358,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Surfer",
+      "w": 300,
+      "h": 477
+    },
+    {
+      "id": "char_4172_xingzh",
+      "name": "行箸",
+      "sort": 357,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Xingzhu",
+      "w": 281,
+      "h": 423
+    },
+    {
+      "id": "char_1039_thorn2",
+      "name": "引星棘刺",
+      "sort": 356,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Thorns the Lodestar",
+      "w": 316,
+      "h": 394
+    },
+    {
+      "id": "char_4164_tecno",
+      "name": "特克诺",
+      "sort": 355,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Tecno",
+      "w": 274,
+      "h": 361
+    },
+    {
+      "id": "char_4163_rosesa",
+      "name": "瑰盐",
+      "sort": 354,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Rose Salt",
+      "w": 420,
+      "h": 420
+    },
+    {
+      "id": "char_1038_whitw2",
+      "name": "荒芜拉普兰德",
+      "sort": 353,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Lappland the Decadenza",
+      "w": 576,
+      "h": 402
+    },
+    {
+      "id": "char_4026_vulpis",
+      "name": "忍冬",
+      "sort": 352,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Vulpisfoglia",
+      "w": 482,
+      "h": 445
+    },
+    {
+      "id": "char_1502_crosly",
+      "name": "弑君者",
+      "sort": 351,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Crownslayer",
+      "w": 315,
+      "h": 406
+    },
+    {
+      "id": "char_4155_talr",
+      "name": "裁度",
+      "sort": 350,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Figurino",
+      "w": 252,
+      "h": 414
+    },
+    {
+      "id": "char_4148_philae",
+      "name": "菲莱",
+      "sort": 349,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Philae",
+      "w": 440,
+      "h": 436
+    },
+    {
+      "id": "char_4165_ctrail",
+      "name": "云迹",
+      "sort": 348,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Contrail",
+      "w": 324,
+      "h": 395
+    },
+    {
+      "id": "char_1019_siege2",
+      "name": "维娜·维多利亚",
+      "sort": 347,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Vina Victoria",
+      "w": 348,
+      "h": 474
+    },
+    {
+      "id": "char_487_bobb",
+      "name": "波卜",
+      "sort": 346,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Bobbing",
+      "w": 363,
+      "h": 387
+    },
+    {
+      "id": "char_4162_cathy",
+      "name": "凯瑟琳",
+      "sort": 345,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Catherine",
+      "w": 216,
+      "h": 415
+    },
+    {
+      "id": "char_4141_marcil",
+      "name": "玛露西尔",
+      "sort": 344,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Marcille",
+      "w": 380,
+      "h": 382
+    },
+    {
+      "id": "char_4142_laios",
+      "name": "莱欧斯",
+      "sort": 343,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Laios",
+      "w": 260,
+      "h": 401
+    },
+    {
+      "id": "char_4144_chilc",
+      "name": "齐尔查克",
+      "sort": 342,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Chilchuck",
+      "w": 266,
+      "h": 353
+    },
+    {
+      "id": "char_4143_sensi",
+      "name": "森西",
+      "sort": 341,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Senshi",
+      "w": 315,
+      "h": 365
+    },
+    {
+      "id": "char_4058_pepe",
+      "name": "佩佩",
+      "sort": 340,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Pepe",
+      "w": 379,
+      "h": 477
+    },
+    {
+      "id": "char_4138_narant",
+      "name": "娜仁图亚",
+      "sort": 339,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Narantuya",
+      "w": 315,
+      "h": 426
+    },
+    {
+      "id": "char_4140_lasher",
+      "name": "衡沙",
+      "sort": 338,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Sand Reckoner",
+      "w": 291,
+      "h": 488
+    },
+    {
+      "id": "char_4139_papyrs",
+      "name": "莎草",
+      "sort": 337,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Papyrus",
+      "w": 308,
+      "h": 457
+    },
+    {
+      "id": "char_4151_tinman",
+      "name": "锡人",
+      "sort": 336,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Tin Man",
+      "w": 325,
+      "h": 418
+    },
+    {
+      "id": "char_4146_nymph",
+      "name": "妮芙",
+      "sort": 335,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Nymph",
+      "w": 402,
+      "h": 452
+    },
+    {
+      "id": "char_4147_mitm",
+      "name": "渡桥",
+      "sort": 334,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Mitm",
+      "w": 381,
+      "h": 410
+    },
+    {
+      "id": "char_4145_ulpia",
+      "name": "乌尔比安",
+      "sort": 333,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Ulpianus",
+      "w": 439,
+      "h": 457
+    },
+    {
+      "id": "char_4079_haini",
+      "name": "海霓",
+      "sort": 332,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Lucilla",
+      "w": 327,
+      "h": 476
+    },
+    {
+      "id": "char_4137_udflow",
+      "name": "深巡",
+      "sort": 331,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Underflow",
+      "w": 259,
+      "h": 456
+    },
+    {
+      "id": "char_1037_amiya3",
+      "name": "阿米娅(医疗)",
+      "sort": 330,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Amiya",
+      "w": 403,
+      "h": 478
+    },
+    {
+      "id": "char_1035_wisdel",
+      "name": "维什戴尔",
+      "sort": 329,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Wiš'adel",
+      "w": 428,
+      "h": 422
+    },
+    {
+      "id": "char_4133_logos",
+      "name": "逻各斯",
+      "sort": 328,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Logos",
+      "w": 378,
+      "h": 470
+    },
+    {
+      "id": "char_4134_cetsyr",
+      "name": "魔王",
+      "sort": 327,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Civilight Eterna",
+      "w": 277,
+      "h": 466
+    },
+    {
+      "id": "char_1036_fang2",
+      "name": "历阵锐枪芬",
+      "sort": 326,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Fang the Fire-sharpened",
+      "w": 465,
+      "h": 426
+    },
+    {
+      "id": "char_4136_phonor",
+      "name": "PhonoR-0",
+      "sort": 325,
+      "prof": "辅助",
+      "rarity": "0",
+      "en": "PhonoR-0",
+      "w": 346,
+      "h": 468
+    },
+    {
+      "id": "char_4132_ascln",
+      "name": "阿斯卡纶",
+      "sort": 324,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Ascalon",
+      "w": 312,
+      "h": 426
+    },
+    {
+      "id": "char_446_aroma",
+      "name": "阿罗玛",
+      "sort": 323,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Aroma",
+      "w": 454,
+      "h": 447
+    },
+    {
+      "id": "char_4131_odda",
+      "name": "奥达",
+      "sort": 322,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Odda",
+      "w": 381,
+      "h": 392
+    },
+    {
+      "id": "char_4130_luton",
+      "name": "露托",
+      "sort": 321,
+      "prof": "重装",
+      "rarity": "3",
+      "en": "Lutonada",
+      "w": 324,
+      "h": 394
+    },
+    {
+      "id": "char_4123_ela",
+      "name": "艾拉",
+      "sort": 320,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Ela",
+      "w": 222,
+      "h": 383
+    },
+    {
+      "id": "char_4125_rdoc",
+      "name": "医生",
+      "sort": 319,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Doc",
+      "w": 260,
+      "h": 400
+    },
+    {
+      "id": "char_4124_iana",
+      "name": "双月",
+      "sort": 318,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Iana",
+      "w": 251,
+      "h": 374
+    },
+    {
+      "id": "char_4126_fuze",
+      "name": "导火索",
+      "sort": 317,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Fuze",
+      "w": 361,
+      "h": 393
+    },
+    {
+      "id": "char_4023_rfalcn",
+      "name": "红隼",
+      "sort": 316,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Kestrel",
+      "w": 328,
+      "h": 398
+    },
+    {
+      "id": "char_2025_shu",
+      "name": "黍",
+      "sort": 315,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Shu",
+      "w": 413,
+      "h": 448
+    },
+    {
+      "id": "char_4121_zuole",
+      "name": "左乐",
+      "sort": 314,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Zuo Le",
+      "w": 359,
+      "h": 392
+    },
+    {
+      "id": "char_4122_grabds",
+      "name": "小满",
+      "sort": 313,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Grain Buds",
+      "w": 321,
+      "h": 423
+    },
+    {
+      "id": "char_4119_wanqin",
+      "name": "万顷",
+      "sort": 312,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Wanqing",
+      "w": 417,
+      "h": 401
+    },
+    {
+      "id": "char_4117_ray",
+      "name": "莱伊",
+      "sort": 311,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Ray",
+      "w": 322,
+      "h": 454
+    },
+    {
+      "id": "char_4081_warmy",
+      "name": "温米",
+      "sort": 310,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Warmy",
+      "w": 415,
+      "h": 464
+    },
+    {
+      "id": "char_4116_blkkgt",
+      "name": "锏",
+      "sort": 309,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Degenbrecher",
+      "w": 390,
+      "h": 399
+    },
+    {
+      "id": "char_194_leto",
+      "name": "烈夏",
+      "sort": 308,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Лето",
+      "w": 484,
+      "h": 415
+    },
+    {
+      "id": "char_4114_harold",
+      "name": "哈洛德",
+      "sort": 307,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Harold",
+      "w": 241,
+      "h": 418
+    },
+    {
+      "id": "char_245_cello",
+      "name": "塑心",
+      "sort": 306,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Virtuosa",
+      "w": 394,
+      "h": 441
+    },
+    {
+      "id": "char_4098_vvana",
+      "name": "薇薇安娜",
+      "sort": 305,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Viviana",
+      "w": 489,
+      "h": 522
+    },
+    {
+      "id": "char_4011_lessng",
+      "name": "止颂",
+      "sort": 304,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Lessing",
+      "w": 398,
+      "h": 409
+    },
+    {
+      "id": "char_4109_baslin",
+      "name": "深律",
+      "sort": 303,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Bassline",
+      "w": 302,
+      "h": 421
+    },
+    {
+      "id": "char_499_kaitou",
+      "name": "折光",
+      "sort": 302,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Diamante",
+      "w": 458,
+      "h": 454
+    },
+    {
+      "id": "char_4100_caper",
+      "name": "跃跃",
+      "sort": 301,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Caper",
+      "w": 265,
+      "h": 463
+    },
+    {
+      "id": "char_4088_hodrer",
+      "name": "赫德雷",
+      "sort": 300,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Hoederer",
+      "w": 389,
+      "h": 413
+    },
+    {
+      "id": "char_494_vendla",
+      "name": "刺玫",
+      "sort": 299,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Vendela",
+      "w": 344,
+      "h": 438
+    },
+    {
+      "id": "char_4110_delphn",
+      "name": "戴菲恩",
+      "sort": 298,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Delphine",
+      "w": 474,
+      "h": 416
+    },
+    {
+      "id": "char_4107_vrdant",
+      "name": "维荻",
+      "sort": 297,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Verdant",
+      "w": 374,
+      "h": 393
+    },
+    {
+      "id": "char_1034_jesca2",
+      "name": "涤火杰西卡",
+      "sort": 296,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Jessica the Liberated",
+      "w": 324,
+      "h": 466
+    },
+    {
+      "id": "char_4105_almond",
+      "name": "杏仁",
+      "sort": 295,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Almond",
+      "w": 273,
+      "h": 417
+    },
+    {
+      "id": "char_4104_coldst",
+      "name": "冰酿",
+      "sort": 294,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Coldshot",
+      "w": 356,
+      "h": 453
+    },
+    {
+      "id": "char_1016_agoat2",
+      "name": "纯烬艾雅法拉",
+      "sort": 293,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Eyjafjalla the Hvít Aska",
+      "w": 508,
+      "h": 419
+    },
+    {
+      "id": "char_1033_swire2",
+      "name": "琳琅诗怀雅",
+      "sort": 292,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Swire the Elegant Wit",
+      "w": 336,
+      "h": 428
+    },
+    {
+      "id": "char_488_buildr",
+      "name": "青枳",
+      "sort": 291,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Poncirus",
+      "w": 383,
+      "h": 417
+    },
+    {
+      "id": "char_4106_bryota",
+      "name": "苍苔",
+      "sort": 290,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Bryophyta",
+      "w": 381,
+      "h": 415
+    },
+    {
+      "id": "char_4102_threye",
+      "name": "凛视",
+      "sort": 289,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Valarqvin",
+      "w": 361,
+      "h": 462
+    },
+    {
+      "id": "char_2012_typhon",
+      "name": "提丰",
+      "sort": 288,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Typhon",
+      "w": 478,
+      "h": 493
+    },
+    {
+      "id": "char_341_sntlla",
+      "name": "寒檀",
+      "sort": 287,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Santalla",
+      "w": 462,
+      "h": 429
+    },
+    {
+      "id": "char_1032_excu2",
+      "name": "圣约送葬人",
+      "sort": 286,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Executor the Ex Foedere",
+      "w": 561,
+      "h": 468
+    },
+    {
+      "id": "char_4015_spuria",
+      "name": "空构",
+      "sort": 285,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Spuria",
+      "w": 344,
+      "h": 435
+    },
+    {
+      "id": "char_498_inside",
+      "name": "隐现",
+      "sort": 284,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Insider",
+      "w": 316,
+      "h": 427
+    },
+    {
+      "id": "char_4093_frston",
+      "name": "Friston-3",
+      "sort": 283,
+      "prof": "重装",
+      "rarity": "0",
+      "en": "Friston-3",
+      "w": 385,
+      "h": 298
+    },
+    {
+      "id": "char_249_mlyss",
+      "name": "缪尔赛思",
+      "sort": 282,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Muelsyse",
+      "w": 382,
+      "h": 438
+    },
+    {
+      "id": "char_4027_heyak",
+      "name": "霍尔海雅",
+      "sort": 281,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Ho'olheyak",
+      "w": 533,
+      "h": 489
+    },
+    {
+      "id": "char_1031_slent2",
+      "name": "淬羽赫默",
+      "sort": 280,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Silence the Paradigmatic",
+      "w": 368,
+      "h": 453
+    },
+    {
+      "id": "char_4006_melnte",
+      "name": "玫拉",
+      "sort": 279,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Melanite",
+      "w": 444,
+      "h": 388
+    },
+    {
+      "id": "char_4087_ines",
+      "name": "伊内丝",
+      "sort": 278,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Ines",
+      "w": 319,
+      "h": 420
+    },
+    {
+      "id": "char_464_cement",
+      "name": "洋灰",
+      "sort": 277,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Cement",
+      "w": 524,
+      "h": 424
+    },
+    {
+      "id": "char_154_morgan",
+      "name": "摩根",
+      "sort": 276,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Morgan",
+      "w": 300,
+      "h": 417
+    },
+    {
+      "id": "char_491_humus",
+      "name": "休谟斯",
+      "sort": 275,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Humus",
+      "w": 503,
+      "h": 446
+    },
+    {
+      "id": "char_4091_ulika",
+      "name": "U-Official",
+      "sort": 274,
+      "prof": "辅助",
+      "rarity": "0",
+      "en": "U-Official",
+      "w": 318,
+      "h": 418
+    },
+    {
+      "id": "char_1029_yato2",
+      "name": "麒麟R夜刀",
+      "sort": 273,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Kirin R Yato",
+      "w": 399,
+      "h": 436
+    },
+    {
+      "id": "char_1030_noirc2",
+      "name": "火龙S黑角",
+      "sort": 272,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Rathalos S Noir Corne",
+      "w": 500,
+      "h": 422
+    },
+    {
+      "id": "char_4077_palico",
+      "name": "泰拉大陆调查团",
+      "sort": 271,
+      "prof": "狙击",
+      "rarity": "0",
+      "en": "Terra Research Commission",
+      "w": 358,
+      "h": 463
+    },
+    {
+      "id": "char_4082_qiubai",
+      "name": "仇白",
+      "sort": 270,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Qiubai",
+      "w": 457,
+      "h": 431
+    },
+    {
+      "id": "char_4083_chimes",
+      "name": "铎铃",
+      "sort": 269,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Wind Chimes",
+      "w": 336,
+      "h": 417
+    },
+    {
+      "id": "char_2024_chyue",
+      "name": "重岳",
+      "sort": 268,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Chongyue",
+      "w": 381,
+      "h": 463
+    },
+    {
+      "id": "char_4080_lin",
+      "name": "林",
+      "sort": 267,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Lin",
+      "w": 260,
+      "h": 425
+    },
+    {
+      "id": "char_493_firwhl",
+      "name": "火哨",
+      "sort": 266,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Firewhistle",
+      "w": 394,
+      "h": 392
+    },
+    {
+      "id": "char_4078_bdhkgt",
+      "name": "截云",
+      "sort": 265,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Jieyun",
+      "w": 327,
+      "h": 432
+    },
+    {
+      "id": "char_1020_reed2",
+      "name": "焰影苇草",
+      "sort": 264,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Reed The Flame Shadow",
+      "w": 601,
+      "h": 452
+    },
+    {
+      "id": "char_297_hamoni",
+      "name": "和弦",
+      "sort": 263,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Harmonie",
+      "w": 457,
+      "h": 434
+    },
+    {
+      "id": "char_4017_puzzle",
+      "name": "谜图",
+      "sort": 262,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Puzzle",
+      "w": 359,
+      "h": 425
+    },
+    {
+      "id": "char_1028_texas2",
+      "name": "缄默德克萨斯",
+      "sort": 261,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Texas the Omertosa",
+      "w": 381,
+      "h": 412
+    },
+    {
+      "id": "char_4065_judge",
+      "name": "斥罪",
+      "sort": 260,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Penance",
+      "w": 278,
+      "h": 426
+    },
+    {
+      "id": "char_427_vigil",
+      "name": "伺夜",
+      "sort": 259,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Vigil",
+      "w": 302,
+      "h": 431
+    },
+    {
+      "id": "char_4014_lunacu",
+      "name": "子月",
+      "sort": 258,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Lunacub",
+      "w": 387,
+      "h": 424
+    },
+    {
+      "id": "char_466_qanik",
+      "name": "雪绒",
+      "sort": 257,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Qanipalaat",
+      "w": 387,
+      "h": 458
+    },
+    {
+      "id": "char_4063_quartz",
+      "name": "石英",
+      "sort": 256,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Quartz",
+      "w": 453,
+      "h": 411
+    },
+    {
+      "id": "char_4072_ironmn",
+      "name": "白铁",
+      "sort": 255,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Stainless",
+      "w": 302,
+      "h": 433
+    },
+    {
+      "id": "char_4071_peper",
+      "name": "明椒",
+      "sort": 254,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Paprika",
+      "w": 347,
+      "h": 438
+    },
+    {
+      "id": "char_157_dagda",
+      "name": "达格达",
+      "sort": 253,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Dagda",
+      "w": 341,
+      "h": 413
+    },
+    {
+      "id": "char_4062_totter",
+      "name": "铅踝",
+      "sort": 252,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Totter",
+      "w": 430,
+      "h": 385
+    },
+    {
+      "id": "char_4066_highmo",
+      "name": "海沫",
+      "sort": 251,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Highmore",
+      "w": 365,
+      "h": 405
+    },
+    {
+      "id": "char_4067_lolxh",
+      "name": "罗小黑",
+      "sort": 250,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Luo Xiaohei",
+      "w": 384,
+      "h": 397
+    },
+    {
+      "id": "char_4064_mlynar",
+      "name": "玛恩纳",
+      "sort": 249,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Młynar",
+      "w": 270,
+      "h": 447
+    },
+    {
+      "id": "char_4032_provs",
+      "name": "但书",
+      "sort": 248,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Proviso",
+      "w": 286,
+      "h": 452
+    },
+    {
+      "id": "char_1026_gvial2",
+      "name": "百炼嘉维尔",
+      "sort": 247,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Gavial the Invincible",
+      "w": 498,
+      "h": 422
+    },
+    {
+      "id": "char_4055_bgsnow",
+      "name": "鸿雪",
+      "sort": 246,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Позёмка",
+      "w": 364,
+      "h": 447
+    },
+    {
+      "id": "char_497_ctable",
+      "name": "晓歌",
+      "sort": 245,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Cantabile",
+      "w": 287,
+      "h": 403
+    },
+    {
+      "id": "char_4054_malist",
+      "name": "至简",
+      "sort": 244,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Minimalist",
+      "w": 332,
+      "h": 391
+    },
+    {
+      "id": "char_4048_doroth",
+      "name": "多萝西",
+      "sort": 243,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Dorothy",
+      "w": 322,
+      "h": 509
+    },
+    {
+      "id": "char_1027_greyy2",
+      "name": "承曦格雷伊",
+      "sort": 242,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Greyy the Lightningbearer",
+      "w": 298,
+      "h": 388
+    },
+    {
+      "id": "char_135_halo",
+      "name": "星源",
+      "sort": 241,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Astgenne",
+      "w": 373,
+      "h": 442
+    },
+    {
+      "id": "char_4046_ebnhlz",
+      "name": "黑键",
+      "sort": 240,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Ebenholz",
+      "w": 385,
+      "h": 467
+    },
+    {
+      "id": "char_1024_hbisc2",
+      "name": "濯尘芙蓉",
+      "sort": 239,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Hibiscus the Purifier",
+      "w": 353,
+      "h": 416
+    },
+    {
+      "id": "char_4047_pianst",
+      "name": "车尔尼",
+      "sort": 238,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Czerny",
+      "w": 315,
+      "h": 486
+    },
+    {
+      "id": "char_4043_erato",
+      "name": "埃拉托",
+      "sort": 237,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Erato",
+      "w": 353,
+      "h": 434
+    },
+    {
+      "id": "char_1023_ghost2",
+      "name": "归溟幽灵鲨",
+      "sort": 236,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Specter the Unchained",
+      "w": 486,
+      "h": 438
+    },
+    {
+      "id": "char_4009_irene",
+      "name": "艾丽妮",
+      "sort": 235,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Irene",
+      "w": 419,
+      "h": 428
+    },
+    {
+      "id": "char_4042_lumen",
+      "name": "流明",
+      "sort": 234,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Lumen",
+      "w": 372,
+      "h": 455
+    },
+    {
+      "id": "char_433_windft",
+      "name": "掠风",
+      "sort": 233,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Windflit",
+      "w": 379,
+      "h": 401
+    },
+    {
+      "id": "char_4039_horn",
+      "name": "号角",
+      "sort": 232,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Horn",
+      "w": 377,
+      "h": 431
+    },
+    {
+      "id": "char_4040_rockr",
+      "name": "洛洛",
+      "sort": 231,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Rockrock",
+      "w": 369,
+      "h": 439
+    },
+    {
+      "id": "char_4045_heidi",
+      "name": "海蒂",
+      "sort": 230,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Heidi",
+      "w": 330,
+      "h": 491
+    },
+    {
+      "id": "char_4041_chnut",
+      "name": "褐果",
+      "sort": 229,
+      "prof": "医疗",
+      "rarity": "3",
+      "en": "Chestnut",
+      "w": 241,
+      "h": 392
+    },
+    {
+      "id": "char_300_phenxi",
+      "name": "菲亚梅塔",
+      "sort": 228,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Fiammetta",
+      "w": 340,
+      "h": 424
+    },
+    {
+      "id": "char_4016_kazema",
+      "name": "风丸",
+      "sort": 227,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Kazemaru",
+      "w": 330,
+      "h": 413
+    },
+    {
+      "id": "char_4036_forcer",
+      "name": "见行者",
+      "sort": 226,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Enforcer",
+      "w": 352,
+      "h": 466
+    },
+    {
+      "id": "char_377_gdglow",
+      "name": "澄闪",
+      "sort": 225,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Goldenglow",
+      "w": 324,
+      "h": 469
+    },
+    {
+      "id": "char_492_quercu",
+      "name": "夏栎",
+      "sort": 224,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Quercus",
+      "w": 322,
+      "h": 470
+    },
+    {
+      "id": "char_2023_ling",
+      "name": "令",
+      "sort": 223,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Ling",
+      "w": 537,
+      "h": 514
+    },
+    {
+      "id": "char_322_lmlee",
+      "name": "老鲤",
+      "sort": 222,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Lee",
+      "w": 298,
+      "h": 477
+    },
+    {
+      "id": "char_476_blkngt",
+      "name": "夜半",
+      "sort": 221,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Blacknight",
+      "w": 309,
+      "h": 398
+    },
+    {
+      "id": "char_1021_kroos2",
+      "name": "寒芒克洛丝",
+      "sort": 220,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Kroos the Keen Glint",
+      "w": 377,
+      "h": 467
+    },
+    {
+      "id": "char_4019_ncdeer",
+      "name": "九色鹿",
+      "sort": 219,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Nine-Colored Deer",
+      "w": 326,
+      "h": 491
+    },
+    {
+      "id": "char_4025_aprot2",
+      "name": "暮落",
+      "sort": 218,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Shalem",
+      "w": 337,
+      "h": 448
+    },
+    {
+      "id": "char_206_gnosis",
+      "name": "灵知",
+      "sort": 217,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Gnosis",
+      "w": 285,
+      "h": 427
+    },
+    {
+      "id": "char_422_aurora",
+      "name": "极光",
+      "sort": 216,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Aurora",
+      "w": 276,
+      "h": 401
+    },
+    {
+      "id": "char_4013_kjera",
+      "name": "耶拉",
+      "sort": 215,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Kjera",
+      "w": 380,
+      "h": 401
+    },
+    {
+      "id": "char_1014_nearl2",
+      "name": "耀骑士临光",
+      "sort": 214,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Nearl the Radiant Knight",
+      "w": 572,
+      "h": 437
+    },
+    {
+      "id": "char_420_flamtl",
+      "name": "焰尾",
+      "sort": 213,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Flametail",
+      "w": 313,
+      "h": 470
+    },
+    {
+      "id": "char_489_serum",
+      "name": "蚀清",
+      "sort": 212,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Corroserum",
+      "w": 309,
+      "h": 399
+    },
+    {
+      "id": "char_496_wildmn",
+      "name": "野鬃",
+      "sort": 211,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Wild Mane",
+      "w": 566,
+      "h": 517
+    },
+    {
+      "id": "char_449_glider",
+      "name": "蜜莓",
+      "sort": 210,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Honeyberry",
+      "w": 240,
+      "h": 421
+    },
+    {
+      "id": "char_4004_pudd",
+      "name": "布丁",
+      "sort": 209,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Pudding",
+      "w": 483,
+      "h": 408
+    },
+    {
+      "id": "char_4000_jnight",
+      "name": "正义骑士号",
+      "sort": 208,
+      "prof": "狙击",
+      "rarity": "0",
+      "en": "",
+      "w": 359,
+      "h": 376
+    },
+    {
+      "id": "char_430_fartth",
+      "name": "远牙",
+      "sort": 207,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Fartooth",
+      "w": 420,
+      "h": 469
+    },
+    {
+      "id": "char_431_ashlok",
+      "name": "灰毫",
+      "sort": 206,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Ashlock",
+      "w": 553,
+      "h": 473
+    },
+    {
+      "id": "char_479_sleach",
+      "name": "琴柳",
+      "sort": 205,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Saileach",
+      "w": 669,
+      "h": 456
+    },
+    {
+      "id": "char_473_mberry",
+      "name": "桑葚",
+      "sort": 204,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Mulberry",
+      "w": 337,
+      "h": 451
+    },
+    {
+      "id": "char_484_robrta",
+      "name": "罗比菈塔",
+      "sort": 203,
+      "prof": "辅助",
+      "rarity": "3",
+      "en": "Roberta",
+      "w": 304,
+      "h": 393
+    },
+    {
+      "id": "char_1013_chen2",
+      "name": "假日威龙陈",
+      "sort": 202,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Ch'en the Holungday",
+      "w": 315,
+      "h": 438
+    },
+    {
+      "id": "char_437_mizuki",
+      "name": "水月",
+      "sort": 201,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Mizuki",
+      "w": 380,
+      "h": 406
+    },
+    {
+      "id": "char_421_crow",
+      "name": "羽毛笔",
+      "sort": 200,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "La Pluma",
+      "w": 313,
+      "h": 415
+    },
+    {
+      "id": "char_486_takila",
+      "name": "龙舌兰",
+      "sort": 199,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Tequila",
+      "w": 382,
+      "h": 333
+    },
+    {
+      "id": "char_485_pallas",
+      "name": "帕拉斯",
+      "sort": 198,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Pallas",
+      "w": 394,
+      "h": 474
+    },
+    {
+      "id": "char_426_billro",
+      "name": "卡涅利安",
+      "sort": 197,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Carnelian",
+      "w": 267,
+      "h": 437
+    },
+    {
+      "id": "char_478_kirara",
+      "name": "绮良",
+      "sort": 196,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Kirara",
+      "w": 325,
+      "h": 435
+    },
+    {
+      "id": "char_369_bena",
+      "name": "贝娜",
+      "sort": 195,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Bena",
+      "w": 391,
+      "h": 417
+    },
+    {
+      "id": "char_469_indigo",
+      "name": "深靛",
+      "sort": 194,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Indigo",
+      "w": 454,
+      "h": 429
+    },
+    {
+      "id": "char_1012_skadi2",
+      "name": "浊心斯卡蒂",
+      "sort": 193,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Skadi the Corrupting Heart",
+      "w": 339,
+      "h": 444
+    },
+    {
+      "id": "char_003_kalts",
+      "name": "凯尔希",
+      "sort": 192,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Kal'tsit",
+      "w": 242,
+      "h": 435
+    },
+    {
+      "id": "char_474_glady",
+      "name": "歌蕾蒂娅",
+      "sort": 191,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Gladiia",
+      "w": 471,
+      "h": 450
+    },
+    {
+      "id": "char_475_akafyu",
+      "name": "赤冬",
+      "sort": 190,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Akafuyu",
+      "w": 335,
+      "h": 481
+    },
+    {
+      "id": "char_472_pasngr",
+      "name": "异客",
+      "sort": 189,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Passenger",
+      "w": 419,
+      "h": 483
+    },
+    {
+      "id": "char_363_toddi",
+      "name": "熔泉",
+      "sort": 188,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Toddifons",
+      "w": 524,
+      "h": 491
+    },
+    {
+      "id": "char_304_zebra",
+      "name": "暴雨",
+      "sort": 187,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Heavyrain",
+      "w": 336,
+      "h": 438
+    },
+    {
+      "id": "char_456_ash",
+      "name": "灰烬",
+      "sort": 186,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Ash",
+      "w": 196,
+      "h": 390
+    },
+    {
+      "id": "char_458_rfrost",
+      "name": "霜华",
+      "sort": 185,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Frost",
+      "w": 240,
+      "h": 401
+    },
+    {
+      "id": "char_457_blitz",
+      "name": "闪击",
+      "sort": 184,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Blitz",
+      "w": 286,
+      "h": 395
+    },
+    {
+      "id": "char_459_tachak",
+      "name": "战车",
+      "sort": 183,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Tachanka",
+      "w": 375,
+      "h": 395
+    },
+    {
+      "id": "char_2015_dusk",
+      "name": "夕",
+      "sort": 182,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Dusk",
+      "w": 523,
+      "h": 403
+    },
+    {
+      "id": "char_362_saga",
+      "name": "嵯峨",
+      "sort": 181,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Saga",
+      "w": 414,
+      "h": 419
+    },
+    {
+      "id": "char_455_nothin",
+      "name": "乌有",
+      "sort": 180,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Mr.Nothing",
+      "w": 313,
+      "h": 408
+    },
+    {
+      "id": "char_1011_lava2",
+      "name": "炎狱炎熔",
+      "sort": 179,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Lava the Purgatory",
+      "w": 219,
+      "h": 390
+    },
+    {
+      "id": "char_402_tuye",
+      "name": "图耶",
+      "sort": 178,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Tuye",
+      "w": 460,
+      "h": 414
+    },
+    {
+      "id": "char_332_archet",
+      "name": "空弦",
+      "sort": 177,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Archetto",
+      "w": 440,
+      "h": 430
+    },
+    {
+      "id": "char_338_iris",
+      "name": "爱丽丝",
+      "sort": 176,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Iris",
+      "w": 299,
+      "h": 518
+    },
+    {
+      "id": "char_452_bstalk",
+      "name": "豆苗",
+      "sort": 175,
+      "prof": "先锋",
+      "rarity": "3",
+      "en": "Beanstalk",
+      "w": 269,
+      "h": 418
+    },
+    {
+      "id": "char_264_f12yin",
+      "name": "山",
+      "sort": 174,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Mountain",
+      "w": 356,
+      "h": 439
+    },
+    {
+      "id": "char_214_kafka",
+      "name": "卡夫卡",
+      "sort": 173,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Kafka",
+      "w": 299,
+      "h": 432
+    },
+    {
+      "id": "char_451_robin",
+      "name": "罗宾",
+      "sort": 172,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Robin",
+      "w": 291,
+      "h": 402
+    },
+    {
+      "id": "char_440_pinecn",
+      "name": "松果",
+      "sort": 171,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Pinecone",
+      "w": 337,
+      "h": 408
+    },
+    {
+      "id": "char_1001_amiya2",
+      "name": "阿米娅(近卫)",
+      "sort": 170,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Amiya",
+      "w": 338,
+      "h": 483
+    },
+    {
+      "id": "char_391_rosmon",
+      "name": "迷迭香",
+      "sort": 169,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Rosmontis",
+      "w": 562,
+      "h": 493
+    },
+    {
+      "id": "char_311_mudrok",
+      "name": "泥岩",
+      "sort": 168,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Mudrock",
+      "w": 447,
+      "h": 485
+    },
+    {
+      "id": "char_436_whispr",
+      "name": "絮雨",
+      "sort": 167,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Whisperain",
+      "w": 456,
+      "h": 423
+    },
+    {
+      "id": "char_347_jaksel",
+      "name": "杰克",
+      "sort": 166,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Jackie",
+      "w": 218,
+      "h": 391
+    },
+    {
+      "id": "char_423_blemsh",
+      "name": "瑕光",
+      "sort": 165,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Blemishine",
+      "w": 326,
+      "h": 430
+    },
+    {
+      "id": "char_346_aosta",
+      "name": "奥斯塔",
+      "sort": 164,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Aosta",
+      "w": 360,
+      "h": 402
+    },
+    {
+      "id": "char_265_sophia",
+      "name": "鞭刃",
+      "sort": 163,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Whislash",
+      "w": 246,
+      "h": 438
+    },
+    {
+      "id": "char_381_bubble",
+      "name": "泡泡",
+      "sort": 162,
+      "prof": "重装",
+      "rarity": "3",
+      "en": "Bubble",
+      "w": 357,
+      "h": 428
+    },
+    {
+      "id": "char_350_surtr",
+      "name": "史尔特尔",
+      "sort": 161,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Surtr",
+      "w": 465,
+      "h": 429
+    },
+    {
+      "id": "char_365_aprl",
+      "name": "四月",
+      "sort": 160,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "April",
+      "w": 314,
+      "h": 460
+    },
+    {
+      "id": "char_388_mint",
+      "name": "薄绿",
+      "sort": 159,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Mint",
+      "w": 316,
+      "h": 417
+    },
+    {
+      "id": "char_271_spikes",
+      "name": "芳汀",
+      "sort": 158,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Arene",
+      "w": 368,
+      "h": 444
+    },
+    {
+      "id": "char_416_zumama",
+      "name": "森蚺",
+      "sort": 157,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Eunectes",
+      "w": 398,
+      "h": 378
+    },
+    {
+      "id": "char_415_flint",
+      "name": "燧石",
+      "sort": 156,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Flint",
+      "w": 255,
+      "h": 398
+    },
+    {
+      "id": "char_411_tomimi",
+      "name": "特米米",
+      "sort": 155,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Tomimi",
+      "w": 413,
+      "h": 524
+    },
+    {
+      "id": "char_366_acdrop",
+      "name": "酸糖",
+      "sort": 154,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Aciddrop",
+      "w": 298,
+      "h": 422
+    },
+    {
+      "id": "char_293_thorns",
+      "name": "棘刺",
+      "sort": 153,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Thorns",
+      "w": 395,
+      "h": 398
+    },
+    {
+      "id": "char_218_cuttle",
+      "name": "安哲拉",
+      "sort": 152,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Andreana",
+      "w": 466,
+      "h": 300
+    },
+    {
+      "id": "char_272_strong",
+      "name": "孑",
+      "sort": 151,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Jaye",
+      "w": 536,
+      "h": 473
+    },
+    {
+      "id": "char_349_chiave",
+      "name": "贾维",
+      "sort": 150,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Chiave",
+      "w": 392,
+      "h": 413
+    },
+    {
+      "id": "char_344_beewax",
+      "name": "蜜蜡",
+      "sort": 149,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Beeswax",
+      "w": 307,
+      "h": 443
+    },
+    {
+      "id": "char_336_folivo",
+      "name": "稀音",
+      "sort": 148,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Scene",
+      "w": 283,
+      "h": 407
+    },
+    {
+      "id": "char_358_lisa",
+      "name": "铃兰",
+      "sort": 147,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Suzuran",
+      "w": 369,
+      "h": 416
+    },
+    {
+      "id": "char_294_ayer",
+      "name": "断崖",
+      "sort": 146,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Ayerscarpe",
+      "w": 525,
+      "h": 403
+    },
+    {
+      "id": "char_345_folnic",
+      "name": "亚叶",
+      "sort": 145,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Folinic",
+      "w": 363,
+      "h": 387
+    },
+    {
+      "id": "char_328_cammou",
+      "name": "卡达",
+      "sort": 144,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Click",
+      "w": 420,
+      "h": 410
+    },
+    {
+      "id": "char_197_poca",
+      "name": "早露",
+      "sort": 143,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Роса",
+      "w": 496,
+      "h": 406
+    },
+    {
+      "id": "char_373_lionhd",
+      "name": "莱恩哈特",
+      "sort": 142,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Leonhardt",
+      "w": 357,
+      "h": 474
+    },
+    {
+      "id": "char_405_absin",
+      "name": "苦艾",
+      "sort": 141,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Absinthe",
+      "w": 355,
+      "h": 395
+    },
+    {
+      "id": "char_258_podego",
+      "name": "波登可",
+      "sort": 140,
+      "prof": "辅助",
+      "rarity": "3",
+      "en": "Podenco",
+      "w": 267,
+      "h": 484
+    },
+    {
+      "id": "char_343_tknogi",
+      "name": "月禾",
+      "sort": 139,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Tsukinogi",
+      "w": 386,
+      "h": 467
+    },
+    {
+      "id": "char_378_asbest",
+      "name": "石棉",
+      "sort": 138,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Asbestos",
+      "w": 465,
+      "h": 402
+    },
+    {
+      "id": "char_113_cqbw",
+      "name": "W",
+      "sort": 137,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "W",
+      "w": 282,
+      "h": 406
+    },
+    {
+      "id": "char_400_weedy",
+      "name": "温蒂",
+      "sort": 136,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Weedy",
+      "w": 358,
+      "h": 453
+    },
+    {
+      "id": "char_401_elysm",
+      "name": "极境",
+      "sort": 135,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Elysium",
+      "w": 359,
+      "h": 480
+    },
+    {
+      "id": "char_376_therex",
+      "name": "THRM-EX",
+      "sort": 134,
+      "prof": "特种",
+      "rarity": "0",
+      "en": "Thermal-EX",
+      "w": 314,
+      "h": 358
+    },
+    {
+      "id": "char_250_phatom",
+      "name": "傀影",
+      "sort": 133,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Phantom",
+      "w": 321,
+      "h": 387
+    },
+    {
+      "id": "char_254_vodfox",
+      "name": "巫恋",
+      "sort": 132,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Shamare",
+      "w": 330,
+      "h": 432
+    },
+    {
+      "id": "char_333_sidero",
+      "name": "铸铁",
+      "sort": 131,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Sideroca",
+      "w": 506,
+      "h": 403
+    },
+    {
+      "id": "char_301_cutter",
+      "name": "刻刀",
+      "sort": 130,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Cutter",
+      "w": 399,
+      "h": 418
+    },
+    {
+      "id": "char_159_peacok",
+      "name": "断罪者",
+      "sort": 129,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Conviction",
+      "w": 349,
+      "h": 410
+    },
+    {
+      "id": "char_222_bpipe",
+      "name": "风笛",
+      "sort": 128,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Bagpipe",
+      "w": 385,
+      "h": 509
+    },
+    {
+      "id": "char_379_sesa",
+      "name": "慑砂",
+      "sort": 127,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Sesa",
+      "w": 336,
+      "h": 433
+    },
+    {
+      "id": "char_252_bibeak",
+      "name": "柏喙",
+      "sort": 126,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Bibeak",
+      "w": 400,
+      "h": 380
+    },
+    {
+      "id": "char_337_utage",
+      "name": "宴",
+      "sort": 125,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Utage",
+      "w": 383,
+      "h": 400
+    },
+    {
+      "id": "char_385_finlpp",
+      "name": "清流",
+      "sort": 124,
+      "prof": "医疗",
+      "rarity": "3",
+      "en": "Purestream",
+      "w": 343,
+      "h": 431
+    },
+    {
+      "id": "char_2013_cerber",
+      "name": "刻俄柏",
+      "sort": 123,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Ceobe",
+      "w": 392,
+      "h": 406
+    },
+    {
+      "id": "char_306_leizi",
+      "name": "惊蛰",
+      "sort": 122,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Leizi",
+      "w": 315,
+      "h": 425
+    },
+    {
+      "id": "char_2014_nian",
+      "name": "年",
+      "sort": 121,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Nian",
+      "w": 578,
+      "h": 418
+    },
+    {
+      "id": "char_225_haak",
+      "name": "阿",
+      "sort": 120,
+      "prof": "特种",
+      "rarity": "5",
+      "en": "Aak",
+      "w": 235,
+      "h": 412
+    },
+    {
+      "id": "char_226_hmau",
+      "name": "吽",
+      "sort": 119,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Hung",
+      "w": 289,
+      "h": 454
+    },
+    {
+      "id": "char_383_snsant",
+      "name": "雪雉",
+      "sort": 118,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Snowsant",
+      "w": 336,
+      "h": 487
+    },
+    {
+      "id": "char_017_huang",
+      "name": "煌",
+      "sort": 117,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Blaze",
+      "w": 497,
+      "h": 441
+    },
+    {
+      "id": "char_367_swllow",
+      "name": "灰喉",
+      "sort": 116,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "GreyThroat",
+      "w": 354,
+      "h": 414
+    },
+    {
+      "id": "char_302_glaze",
+      "name": "安比尔",
+      "sort": 115,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Ambriel",
+      "w": 461,
+      "h": 414
+    },
+    {
+      "id": "char_356_broca",
+      "name": "布洛卡",
+      "sort": 114,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Broca",
+      "w": 423,
+      "h": 403
+    },
+    {
+      "id": "char_261_sddrag",
+      "name": "苇草",
+      "sort": 113,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Reed",
+      "w": 514,
+      "h": 448
+    },
+    {
+      "id": "char_213_mostma",
+      "name": "莫斯提马",
+      "sort": 112,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Mostima",
+      "w": 392,
+      "h": 413
+    },
+    {
+      "id": "char_243_waaifu",
+      "name": "槐琥",
+      "sort": 111,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Waai Fu",
+      "w": 441,
+      "h": 411
+    },
+    {
+      "id": "char_325_bison",
+      "name": "拜松",
+      "sort": 110,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Bison",
+      "w": 314,
+      "h": 395
+    },
+    {
+      "id": "char_133_mm",
+      "name": "梅",
+      "sort": 109,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "May",
+      "w": 292,
+      "h": 444
+    },
+    {
+      "id": "char_275_breeze",
+      "name": "微风",
+      "sort": 108,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Breeze",
+      "w": 400,
+      "h": 444
+    },
+    {
+      "id": "char_355_ethan",
+      "name": "伊桑",
+      "sort": 107,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Ethan",
+      "w": 302,
+      "h": 387
+    },
+    {
+      "id": "char_248_mgllan",
+      "name": "麦哲伦",
+      "sort": 106,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Magallan",
+      "w": 283,
+      "h": 393
+    },
+    {
+      "id": "char_279_excu",
+      "name": "送葬人",
+      "sort": 105,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Executor",
+      "w": 339,
+      "h": 409
+    },
+    {
+      "id": "char_131_flameb",
+      "name": "炎客",
+      "sort": 104,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Flamebringer",
+      "w": 317,
+      "h": 438
+    },
+    {
+      "id": "char_190_clour",
+      "name": "红云",
+      "sort": 103,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Vermeil",
+      "w": 310,
+      "h": 416
+    },
+    {
+      "id": "char_260_durnar",
+      "name": "坚雷",
+      "sort": 102,
+      "prof": "重装",
+      "rarity": "3",
+      "en": "Dur-nar",
+      "w": 453,
+      "h": 412
+    },
+    {
+      "id": "char_188_helage",
+      "name": "赫拉格",
+      "sort": 101,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Hellagur",
+      "w": 419,
+      "h": 463
+    },
+    {
+      "id": "char_274_astesi",
+      "name": "星极",
+      "sort": 100,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Astesia",
+      "w": 413,
+      "h": 400
+    },
+    {
+      "id": "char_151_myrtle",
+      "name": "桃金娘",
+      "sort": 99,
+      "prof": "先锋",
+      "rarity": "3",
+      "en": "Myrtle",
+      "w": 394,
+      "h": 535
+    },
+    {
+      "id": "char_340_shwaz",
+      "name": "黑",
+      "sort": 98,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Schwarz",
+      "w": 340,
+      "h": 422
+    },
+    {
+      "id": "char_326_glacus",
+      "name": "格劳克斯",
+      "sort": 97,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Glaucus",
+      "w": 288,
+      "h": 501
+    },
+    {
+      "id": "char_348_ceylon",
+      "name": "锡兰",
+      "sort": 96,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Ceylon",
+      "w": 390,
+      "h": 469
+    },
+    {
+      "id": "char_298_susuro",
+      "name": "苏苏洛",
+      "sort": 95,
+      "prof": "医疗",
+      "rarity": "3",
+      "en": "Sussurro",
+      "w": 363,
+      "h": 386
+    },
+    {
+      "id": "char_010_chen",
+      "name": "陈",
+      "sort": 94,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Ch'en",
+      "w": 354,
+      "h": 414
+    },
+    {
+      "id": "char_308_swire",
+      "name": "诗怀雅",
+      "sort": 93,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Swire",
+      "w": 345,
+      "h": 422
+    },
+    {
+      "id": "char_253_greyy",
+      "name": "格雷伊",
+      "sort": 92,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Greyy",
+      "w": 319,
+      "h": 406
+    },
+    {
+      "id": "char_284_spot",
+      "name": "斑点",
+      "sort": 91,
+      "prof": "重装",
+      "rarity": "2",
+      "en": "Spot",
+      "w": 253,
+      "h": 402
+    },
+    {
+      "id": "char_281_popka",
+      "name": "泡普卡",
+      "sort": 90,
+      "prof": "近卫",
+      "rarity": "2",
+      "en": "Popukar",
+      "w": 477,
+      "h": 419
+    },
+    {
+      "id": "char_263_skadi",
+      "name": "斯卡蒂",
+      "sort": 89,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "Skadi",
+      "w": 304,
+      "h": 408
+    },
+    {
+      "id": "char_220_grani",
+      "name": "格拉尼",
+      "sort": 88,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Grani",
+      "w": 394,
+      "h": 448
+    },
+    {
+      "id": "char_164_nightm",
+      "name": "夜魔",
+      "sort": 87,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Nightmare",
+      "w": 441,
+      "h": 416
+    },
+    {
+      "id": "char_137_brownb",
+      "name": "猎蜂",
+      "sort": 86,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Beehunter",
+      "w": 235,
+      "h": 382
+    },
+    {
+      "id": "char_283_midn",
+      "name": "月见夜",
+      "sort": 85,
+      "prof": "近卫",
+      "rarity": "2",
+      "en": "Midnight",
+      "w": 219,
+      "h": 407
+    },
+    {
+      "id": "char_282_catap",
+      "name": "空爆",
+      "sort": 84,
+      "prof": "狙击",
+      "rarity": "2",
+      "en": "Catapult",
+      "w": 333,
+      "h": 406
+    },
+    {
+      "id": "char_230_savage",
+      "name": "暴行",
+      "sort": 83,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Savage",
+      "w": 419,
+      "h": 470
+    },
+    {
+      "id": "char_172_svrash",
+      "name": "银灰",
+      "sort": 82,
+      "prof": "近卫",
+      "rarity": "5",
+      "en": "SilverAsh",
+      "w": 485,
+      "h": 484
+    },
+    {
+      "id": "char_202_demkni",
+      "name": "塞雷娅",
+      "sort": 81,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Saria",
+      "w": 318,
+      "h": 396
+    },
+    {
+      "id": "char_136_hsguma",
+      "name": "星熊",
+      "sort": 80,
+      "prof": "重装",
+      "rarity": "5",
+      "en": "Hoshiguma",
+      "w": 341,
+      "h": 397
+    },
+    {
+      "id": "char_179_cgbird",
+      "name": "夜莺",
+      "sort": 79,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Nightingale",
+      "w": 359,
+      "h": 484
+    },
+    {
+      "id": "char_147_shining",
+      "name": "闪灵",
+      "sort": 78,
+      "prof": "医疗",
+      "rarity": "5",
+      "en": "Shining",
+      "w": 317,
+      "h": 400
+    },
+    {
+      "id": "char_291_aglina",
+      "name": "安洁莉娜",
+      "sort": 77,
+      "prof": "辅助",
+      "rarity": "5",
+      "en": "Angelina",
+      "w": 430,
+      "h": 431
+    },
+    {
+      "id": "char_180_amgoat",
+      "name": "艾雅法拉",
+      "sort": 76,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Eyjafjalla",
+      "w": 372,
+      "h": 416
+    },
+    {
+      "id": "char_134_ifrit",
+      "name": "伊芙利特",
+      "sort": 75,
+      "prof": "术师",
+      "rarity": "5",
+      "en": "Ifrit",
+      "w": 381,
+      "h": 384
+    },
+    {
+      "id": "char_112_siege",
+      "name": "推进之王",
+      "sort": 74,
+      "prof": "先锋",
+      "rarity": "5",
+      "en": "Siege",
+      "w": 268,
+      "h": 449
+    },
+    {
+      "id": "char_103_angel",
+      "name": "能天使",
+      "sort": 73,
+      "prof": "狙击",
+      "rarity": "5",
+      "en": "Exusiai",
+      "w": 304,
+      "h": 398
+    },
+    {
+      "id": "char_241_panda",
+      "name": "食铁兽",
+      "sort": 72,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "FEater",
+      "w": 321,
+      "h": 386
+    },
+    {
+      "id": "char_215_mantic",
+      "name": "狮蝎",
+      "sort": 71,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Manticore",
+      "w": 369,
+      "h": 417
+    },
+    {
+      "id": "char_101_sora",
+      "name": "空",
+      "sort": 70,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Sora",
+      "w": 198,
+      "h": 428
+    },
+    {
+      "id": "char_195_glassb",
+      "name": "真理",
+      "sort": 69,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Истина",
+      "w": 254,
+      "h": 403
+    },
+    {
+      "id": "char_174_slbell",
+      "name": "初雪",
+      "sort": 68,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Pramanix",
+      "w": 301,
+      "h": 412
+    },
+    {
+      "id": "char_173_slchan",
+      "name": "崖心",
+      "sort": 67,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Cliffheart",
+      "w": 371,
+      "h": 450
+    },
+    {
+      "id": "char_158_milu",
+      "name": "守林人",
+      "sort": 66,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Firewatch",
+      "w": 339,
+      "h": 397
+    },
+    {
+      "id": "char_145_prove",
+      "name": "普罗旺斯",
+      "sort": 65,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Provence",
+      "w": 364,
+      "h": 441
+    },
+    {
+      "id": "char_163_hpsts",
+      "name": "火神",
+      "sort": 64,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Vulcan",
+      "w": 434,
+      "h": 445
+    },
+    {
+      "id": "char_201_moeshd",
+      "name": "可颂",
+      "sort": 63,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Croissant",
+      "w": 296,
+      "h": 388
+    },
+    {
+      "id": "char_107_liskam",
+      "name": "雷蛇",
+      "sort": 62,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Liskarm",
+      "w": 276,
+      "h": 436
+    },
+    {
+      "id": "char_144_red",
+      "name": "红",
+      "sort": 61,
+      "prof": "特种",
+      "rarity": "4",
+      "en": "Projekt Red",
+      "w": 264,
+      "h": 407
+    },
+    {
+      "id": "char_148_nearl",
+      "name": "临光",
+      "sort": 60,
+      "prof": "重装",
+      "rarity": "4",
+      "en": "Nearl",
+      "w": 325,
+      "h": 422
+    },
+    {
+      "id": "char_171_bldsk",
+      "name": "华法琳",
+      "sort": 59,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Warfarin",
+      "w": 396,
+      "h": 379
+    },
+    {
+      "id": "char_108_silent",
+      "name": "赫默",
+      "sort": 58,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Silence",
+      "w": 281,
+      "h": 410
+    },
+    {
+      "id": "char_242_otter",
+      "name": "梅尔",
+      "sort": 57,
+      "prof": "辅助",
+      "rarity": "4",
+      "en": "Mayer",
+      "w": 393,
+      "h": 403
+    },
+    {
+      "id": "char_166_skfire",
+      "name": "天火",
+      "sort": 56,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Skyfire",
+      "w": 392,
+      "h": 407
+    },
+    {
+      "id": "char_002_amiya",
+      "name": "阿米娅",
+      "sort": 55,
+      "prof": "术师",
+      "rarity": "4",
+      "en": "Amiya",
+      "w": 265,
+      "h": 453
+    },
+    {
+      "id": "char_219_meteo",
+      "name": "陨星",
+      "sort": 54,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Meteorite",
+      "w": 399,
+      "h": 378
+    },
+    {
+      "id": "char_204_platnm",
+      "name": "白金",
+      "sort": 53,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Platinum",
+      "w": 307,
+      "h": 421
+    },
+    {
+      "id": "char_129_bluep",
+      "name": "蓝毒",
+      "sort": 52,
+      "prof": "狙击",
+      "rarity": "4",
+      "en": "Blue Poison",
+      "w": 236,
+      "h": 394
+    },
+    {
+      "id": "char_143_ghost",
+      "name": "幽灵鲨",
+      "sort": 51,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Specter",
+      "w": 454,
+      "h": 408
+    },
+    {
+      "id": "char_140_whitew",
+      "name": "拉普兰德",
+      "sort": 50,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Lappland",
+      "w": 350,
+      "h": 415
+    },
+    {
+      "id": "char_155_tiger",
+      "name": "因陀罗",
+      "sort": 49,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Indra",
+      "w": 329,
+      "h": 397
+    },
+    {
+      "id": "char_106_franka",
+      "name": "芙兰卡",
+      "sort": 48,
+      "prof": "近卫",
+      "rarity": "4",
+      "en": "Franka",
+      "w": 242,
+      "h": 455
+    },
+    {
+      "id": "char_102_texas",
+      "name": "德克萨斯",
+      "sort": 47,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Texas",
+      "w": 304,
+      "h": 427
+    },
+    {
+      "id": "char_115_headbr",
+      "name": "凛冬",
+      "sort": 46,
+      "prof": "先锋",
+      "rarity": "4",
+      "en": "Зима",
+      "w": 293,
+      "h": 379
+    },
+    {
+      "id": "char_128_plosis",
+      "name": "白面鸮",
+      "sort": 45,
+      "prof": "医疗",
+      "rarity": "4",
+      "en": "Ptilopsis",
+      "w": 369,
+      "h": 400
+    },
+    {
+      "id": "char_277_sqrrel",
+      "name": "阿消",
+      "sort": 44,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Shaw",
+      "w": 293,
+      "h": 373
+    },
+    {
+      "id": "char_183_skgoat",
+      "name": "地灵",
+      "sort": 43,
+      "prof": "辅助",
+      "rarity": "3",
+      "en": "Earthspirit",
+      "w": 469,
+      "h": 456
+    },
+    {
+      "id": "char_110_deepcl",
+      "name": "深海色",
+      "sort": 42,
+      "prof": "辅助",
+      "rarity": "3",
+      "en": "Deepcolor",
+      "w": 277,
+      "h": 420
+    },
+    {
+      "id": "char_196_sunbr",
+      "name": "古米",
+      "sort": 41,
+      "prof": "重装",
+      "rarity": "3",
+      "en": "Гум",
+      "w": 369,
+      "h": 392
+    },
+    {
+      "id": "char_150_snakek",
+      "name": "蛇屠箱",
+      "sort": 40,
+      "prof": "重装",
+      "rarity": "3",
+      "en": "Cuora",
+      "w": 285,
+      "h": 407
+    },
+    {
+      "id": "char_199_yak",
+      "name": "角峰",
+      "sort": 39,
+      "prof": "重装",
+      "rarity": "3",
+      "en": "Matterhorn",
+      "w": 377,
+      "h": 444
+    },
+    {
+      "id": "char_181_flower",
+      "name": "调香师",
+      "sort": 38,
+      "prof": "医疗",
+      "rarity": "3",
+      "en": "Perfumer",
+      "w": 389,
+      "h": 510
+    },
+    {
+      "id": "char_187_ccheal",
+      "name": "嘉维尔",
+      "sort": 37,
+      "prof": "医疗",
+      "rarity": "3",
+      "en": "Gavial",
+      "w": 424,
+      "h": 443
+    },
+    {
+      "id": "char_117_myrrh",
+      "name": "末药",
+      "sort": 36,
+      "prof": "医疗",
+      "rarity": "3",
+      "en": "Myrrh",
+      "w": 260,
+      "h": 426
+    },
+    {
+      "id": "char_236_rope",
+      "name": "暗索",
+      "sort": 35,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Rope",
+      "w": 294,
+      "h": 497
+    },
+    {
+      "id": "char_237_gravel",
+      "name": "砾",
+      "sort": 34,
+      "prof": "特种",
+      "rarity": "3",
+      "en": "Gravel",
+      "w": 358,
+      "h": 398
+    },
+    {
+      "id": "char_185_frncat",
+      "name": "慕斯",
+      "sort": 33,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Mousse",
+      "w": 279,
+      "h": 394
+    },
+    {
+      "id": "char_127_estell",
+      "name": "艾丝黛尔",
+      "sort": 32,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Estelle",
+      "w": 276,
+      "h": 391
+    },
+    {
+      "id": "char_193_frostl",
+      "name": "霜叶",
+      "sort": 31,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Frostleaf",
+      "w": 253,
+      "h": 501
+    },
+    {
+      "id": "char_289_gyuki",
+      "name": "缠丸",
+      "sort": 30,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Matoimaru",
+      "w": 532,
+      "h": 418
+    },
+    {
+      "id": "char_130_doberm",
+      "name": "杜宾",
+      "sort": 29,
+      "prof": "近卫",
+      "rarity": "3",
+      "en": "Dobermann",
+      "w": 308,
+      "h": 414
+    },
+    {
+      "id": "char_290_vigna",
+      "name": "红豆",
+      "sort": 28,
+      "prof": "先锋",
+      "rarity": "3",
+      "en": "Vigna",
+      "w": 528,
+      "h": 407
+    },
+    {
+      "id": "char_149_scave",
+      "name": "清道夫",
+      "sort": 27,
+      "prof": "先锋",
+      "rarity": "3",
+      "en": "Scavenger",
+      "w": 305,
+      "h": 396
+    },
+    {
+      "id": "char_198_blackd",
+      "name": "讯使",
+      "sort": 26,
+      "prof": "先锋",
+      "rarity": "3",
+      "en": "Courier",
+      "w": 439,
+      "h": 423
+    },
+    {
+      "id": "char_118_yuki",
+      "name": "白雪",
+      "sort": 25,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "ShiraYuki",
+      "w": 333,
+      "h": 389
+    },
+    {
+      "id": "char_126_shotst",
+      "name": "流星",
+      "sort": 24,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Meteor",
+      "w": 317,
+      "h": 408
+    },
+    {
+      "id": "char_235_jesica",
+      "name": "杰西卡",
+      "sort": 23,
+      "prof": "狙击",
+      "rarity": "3",
+      "en": "Jessica",
+      "w": 342,
+      "h": 404
+    },
+    {
+      "id": "char_109_fmout",
+      "name": "远山",
+      "sort": 22,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Gitano",
+      "w": 304,
+      "h": 432
+    },
+    {
+      "id": "char_141_nights",
+      "name": "夜烟",
+      "sort": 21,
+      "prof": "术师",
+      "rarity": "3",
+      "en": "Haze",
+      "w": 317,
+      "h": 428
+    },
+    {
+      "id": "char_278_orchid",
+      "name": "梓兰",
+      "sort": 20,
+      "prof": "辅助",
+      "rarity": "2",
+      "en": "Orchid",
+      "w": 425,
+      "h": 408
+    },
+    {
+      "id": "char_210_stward",
+      "name": "史都华德",
+      "sort": 19,
+      "prof": "术师",
+      "rarity": "2",
+      "en": "Steward",
+      "w": 236,
+      "h": 420
+    },
+    {
+      "id": "char_212_ansel",
+      "name": "安赛尔",
+      "sort": 18,
+      "prof": "医疗",
+      "rarity": "2",
+      "en": "Ansel",
+      "w": 237,
+      "h": 382
+    },
+    {
+      "id": "char_120_hibisc",
+      "name": "芙蓉",
+      "sort": 17,
+      "prof": "医疗",
+      "rarity": "2",
+      "en": "Hibiscus",
+      "w": 358,
+      "h": 404
+    },
+    {
+      "id": "char_121_lava",
+      "name": "炎熔",
+      "sort": 16,
+      "prof": "术师",
+      "rarity": "2",
+      "en": "Lava",
+      "w": 275,
+      "h": 413
+    },
+    {
+      "id": "char_211_adnach",
+      "name": "安德切尔",
+      "sort": 15,
+      "prof": "狙击",
+      "rarity": "2",
+      "en": "Adnachiel",
+      "w": 332,
+      "h": 405
+    },
+    {
+      "id": "char_124_kroos",
+      "name": "克洛丝",
+      "sort": 14,
+      "prof": "狙击",
+      "rarity": "2",
+      "en": "Kroos",
+      "w": 310,
+      "h": 454
+    },
+    {
+      "id": "char_122_beagle",
+      "name": "米格鲁",
+      "sort": 13,
+      "prof": "重装",
+      "rarity": "2",
+      "en": "Beagle",
+      "w": 436,
+      "h": 404
+    },
+    {
+      "id": "char_209_ardign",
+      "name": "卡缇",
+      "sort": 12,
+      "prof": "重装",
+      "rarity": "2",
+      "en": "Cardigan",
+      "w": 276,
+      "h": 403
+    },
+    {
+      "id": "char_208_melan",
+      "name": "玫兰莎",
+      "sort": 11,
+      "prof": "近卫",
+      "rarity": "2",
+      "en": "Melantha",
+      "w": 289,
+      "h": 460
+    },
+    {
+      "id": "char_192_falco",
+      "name": "翎羽",
+      "sort": 10,
+      "prof": "先锋",
+      "rarity": "2",
+      "en": "Plume",
+      "w": 451,
+      "h": 399
+    },
+    {
+      "id": "char_240_wyvern",
+      "name": "香草",
+      "sort": 9,
+      "prof": "先锋",
+      "rarity": "2",
+      "en": "Vanilla",
+      "w": 382,
+      "h": 380
+    },
+    {
+      "id": "char_123_fang",
+      "name": "芬",
+      "sort": 8,
+      "prof": "先锋",
+      "rarity": "2",
+      "en": "Fang",
+      "w": 402,
+      "h": 414
+    },
+    {
+      "id": "char_009_12fce",
+      "name": "12F",
+      "sort": 7,
+      "prof": "术师",
+      "rarity": "1",
+      "en": "12F",
+      "w": 380,
+      "h": 410
+    },
+    {
+      "id": "char_501_durin",
+      "name": "杜林",
+      "sort": 6,
+      "prof": "术师",
+      "rarity": "1",
+      "en": "Durin",
+      "w": 282,
+      "h": 347
+    },
+    {
+      "id": "char_503_rang",
+      "name": "巡林者",
+      "sort": 5,
+      "prof": "狙击",
+      "rarity": "1",
+      "en": "Rangers",
+      "w": 412,
+      "h": 370
+    },
+    {
+      "id": "char_500_noirc",
+      "name": "黑角",
+      "sort": 4,
+      "prof": "重装",
+      "rarity": "1",
+      "en": "Noir Corne",
+      "w": 309,
+      "h": 396
+    },
+    {
+      "id": "char_502_nblade",
+      "name": "夜刀",
+      "sort": 3,
+      "prof": "先锋",
+      "rarity": "1",
+      "en": "Yato",
+      "w": 288,
+      "h": 410
+    },
+    {
+      "id": "char_286_cast3",
+      "name": "Castle-3",
+      "sort": 2,
+      "prof": "近卫",
+      "rarity": "0",
+      "en": "Castle-3",
+      "w": 297,
+      "h": 322
+    },
+    {
+      "id": "char_285_medic2",
+      "name": "Lancet-2",
+      "sort": 1,
+      "prof": "医疗",
+      "rarity": "0",
+      "en": "Lancet-2",
+      "w": 323,
+      "h": 301
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "arknights-operator-matrix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "明日方舟干员剧情战力 × 游戏内强度四象限",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "arknights",
+    "spine",
+    "vite"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

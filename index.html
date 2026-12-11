@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070a10" />
+  <title>干员战力象限 · Operator Matrix</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M16 2.5 29.5 16 16 29.5 2.5 16 16 2.5Z" stroke="currentColor" stroke-width="1"/>
+          <path d="M16 8.2 23.8 16 16 23.8 8.2 16 16 8.2Z" stroke="currentColor" stroke-width="1" opacity=".55"/>
+          <circle cx="16" cy="16" r="1.7" fill="currentColor"/>
+        </svg>
+      </div>
+      <h1>干员战力象限</h1>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="resetBtn" type="button">
+        <span class="btn-dot" aria-hidden="true"></span>重置
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="chart-area" aria-label="干员战力四象限">
+      <div class="chart-column">
+        <div class="y-axis-title" aria-hidden="true">
+          <i></i><span class="axis-name">剧情战力</span><i></i>
+        </div>
+        <div class="chart" id="chart">
+          <div class="quadrant quad-tl"></div>
+          <div class="quadrant quad-tr"></div>
+          <div class="quadrant quad-bl"></div>
+          <div class="quadrant quad-br"></div>
+
+          <svg class="grid" viewBox="0 0 1400 1000" preserveAspectRatio="none" aria-hidden="true">
+            <g class="grid-lines">
+              <path d="M100 0V1000M200 0V1000M300 0V1000M400 0V1000M500 0V1000M600 0V1000M800 0V1000M900 0V1000M1000 0V1000M1100 0V1000M1200 0V1000M1300 0V1000"/>
+              <path d="M0 100H1400M0 200H1400M0 300H1400M0 400H1400M0 600H1400M0 700H1400M0 800H1400M0 900H1400"/>
+            </g>
+            <g class="axis-ticks">
+              <path d="M700 0V1000M0 500H1400"/>
+              <path d="M96 494V506M196 494V506M296 494V506M396 494V506M496 494V506M596 494V506M804 494V506M904 494V506M1004 494V506M1104 494V506M1204 494V506M1304 494V506"/>
+              <path d="M694 96H706M694 196H706M694 296H706M694 396H706M694 596H706M694 696H706M694 796H706M694 896H706"/>
+            </g>
+            <polygon class="axis-arrow" points="1400,500 1376,491 1376,509"/>
+            <polygon class="axis-arrow" points="700,0 691,24 709,24"/>
+            <circle class="axis-origin" cx="700" cy="500" r="4.5"/>
+            <circle class="axis-origin-ring" cx="700" cy="500" r="11"/>
+          </svg>
+
+          <div class="corner corner-tl"></div>
+          <div class="corner corner-tr"></div>
+          <div class="corner corner-bl"></div>
+          <div class="corner corner-br"></div>
+
+          <div class="empty-hint" id="emptyHint" aria-hidden="true">
+            <div class="hint-cross"><i></i><i></i><b></b></div>
+          </div>
+
+          <div class="board" id="board"></div>
+        </div>
+
+        <div class="x-axis-title" aria-hidden="true">
+          <i></i><span class="axis-name">游戏内强度</span><i></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="dock" aria-label="全部干员">
+      <div class="dock-head">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5"></circle>
+            <path d="m15.4 15.4 5.1 5.1"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜索" aria-label="搜索干员" autocomplete="off" spellcheck="false" />
+        </label>
+        <span class="dock-rule" aria-hidden="true"></span>
+        <span id="countText">0 / 443</span>
+      </div>
+      <div class="shelf-wrap">
+        <div class="shelf" id="shelf" aria-label="全部干员，按实装顺序倒序"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="drag-layer" id="dragLayer" aria-hidden="true"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
